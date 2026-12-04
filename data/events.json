@@ -1,14 +1,4 @@
 {
- "generated_at": "2026-12-04T18:40:29+08:00",
- "events": [
-  {
-   "type": "quota_gone",
-   "office": "RKO",
-   "date": "2026-12-30",
-   "session": "R",
-   "from": "y",
-   "to": "r",
-   "detected_at": "2026-12-04T18:40:38+08:00"
-  }
- ]
+ "generated_at": "2026-12-04T19:00:48+08:00",
+ "events": []
 }
