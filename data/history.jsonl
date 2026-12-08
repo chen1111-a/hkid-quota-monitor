@@ -21016,3 +21016,4 @@
 {"type": "new_date", "office": "RTK", "date": "2027-04-10", "session": "R", "from": null, "to": "g", "detected_at": "2026-12-08T00:15:28+08:00", "src": "12/08/2026 00:15:20"}
 {"type": "new_date", "office": "TMO", "date": "2027-04-10", "session": "R", "from": null, "to": "g", "detected_at": "2026-12-08T00:15:28+08:00", "src": "12/08/2026 00:15:20"}
 {"type": "new_date", "office": "YLO", "date": "2027-04-10", "session": "R", "from": null, "to": "g", "detected_at": "2026-12-08T00:15:28+08:00", "src": "12/08/2026 00:15:20"}
+{"type": "quota_open", "office": "RKO", "date": "2026-12-09", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-08T09:20:32+08:00", "src": "12/08/2026 09:19:14"}
