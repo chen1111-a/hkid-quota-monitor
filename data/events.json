@@ -1,4 +1,23 @@
 {
- "generated_at": "2026-12-14T17:04:28+08:00",
- "events": []
+ "generated_at": "2026-12-14T17:06:17+08:00",
+ "events": [
+  {
+   "type": "quota_open",
+   "office": "RHK",
+   "date": "2027-01-04",
+   "session": "R",
+   "from": "r",
+   "to": "y",
+   "detected_at": "2026-12-14T17:06:18+08:00"
+  },
+  {
+   "type": "quota_open",
+   "office": "RKO",
+   "date": "2027-01-07",
+   "session": "R",
+   "from": "r",
+   "to": "y",
+   "detected_at": "2026-12-14T17:06:18+08:00"
+  }
+ ]
 }
