@@ -21701,3 +21701,5 @@
 {"type": "quota_open", "office": "YLO", "date": "2026-12-31", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T16:37:18+08:00", "src": "12/15/2026 16:35:54"}
 {"type": "quota_open", "office": "YLO", "date": "2027-01-04", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T16:37:18+08:00", "src": "12/15/2026 16:35:54"}
 {"type": "quota_open", "office": "YLO", "date": "2027-01-05", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T16:37:18+08:00", "src": "12/15/2026 16:35:54"}
+{"type": "quota_open", "office": "RHK", "date": "2027-01-30", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T17:06:31+08:00", "src": "12/15/2026 17:05:58"}
+{"type": "quota_open", "office": "RKO", "date": "2026-12-16", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T17:06:31+08:00", "src": "12/15/2026 17:05:58"}
