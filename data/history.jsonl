@@ -21670,3 +21670,4 @@
 {"type": "quota_open", "office": "YLO", "date": "2026-12-29", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T11:20:40+08:00", "src": "12/15/2026 11:20:25"}
 {"type": "quota_open", "office": "FTO", "date": "2026-12-17", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T12:20:29+08:00", "src": "12/15/2026 12:20:11"}
 {"type": "quota_open", "office": "TMO", "date": "2027-01-07", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T12:20:29+08:00", "src": "12/15/2026 12:20:11"}
+{"type": "quota_open", "office": "FTO", "date": "2027-01-04", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-15T14:37:28+08:00", "src": "12/15/2026 14:36:51"}
