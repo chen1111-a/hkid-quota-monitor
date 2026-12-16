@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T23:07:35+08:00",
+ "generated_at": "2026-12-16T23:22:20+08:00",
  "events": [
   {
-   "type": "quota_open",
+   "type": "quota_gone",
    "office": "TMO",
    "date": "2026-12-17",
    "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-16T23:07:36+08:00"
+   "from": "y",
+   "to": "r",
+   "detected_at": "2026-12-16T23:22:21+08:00"
   }
  ]
 }
