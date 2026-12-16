@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T16:50:31+08:00",
+ "generated_at": "2026-12-16T16:51:18+08:00",
  "events": [
   {
    "type": "quota_open",
    "office": "YLO",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "session": "R",
    "from": "r",
    "to": "y",
-   "detected_at": "2026-12-16T16:50:32+08:00"
+   "detected_at": "2026-12-16T16:51:19+08:00"
   }
  ]
 }
