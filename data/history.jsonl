@@ -22265,3 +22265,8 @@
 {"type": "quota_open", "office": "YLO", "date": "2027-01-04", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T10:19:42+08:00", "src": "12/23/2026 10:19:07"}
 {"type": "quota_open", "office": "YLO", "date": "2027-01-06", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T10:19:42+08:00", "src": "12/23/2026 10:19:07"}
 {"type": "quota_open", "office": "YLO", "date": "2027-01-08", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T10:19:42+08:00", "src": "12/23/2026 10:19:07"}
+{"type": "quota_open", "office": "RHK", "date": "2026-12-24", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T11:04:32+08:00", "src": "12/23/2026 11:04:30"}
+{"type": "quota_open", "office": "RKO", "date": "2026-12-24", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T11:04:32+08:00", "src": "12/23/2026 11:04:30"}
+{"type": "quota_open", "office": "RKO", "date": "2026-12-28", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T11:04:32+08:00", "src": "12/23/2026 11:04:30"}
+{"type": "quota_open", "office": "RKO", "date": "2026-12-31", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T11:04:32+08:00", "src": "12/23/2026 11:04:30"}
+{"type": "quota_open", "office": "RTK", "date": "2027-01-05", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-23T11:04:32+08:00", "src": "12/23/2026 11:04:30"}
