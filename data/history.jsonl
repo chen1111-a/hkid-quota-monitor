@@ -22404,3 +22404,12 @@
 {"type": "quota_open", "office": "YLO", "date": "2027-01-07", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T11:19:23+08:00", "src": "12/25/2026 11:19:08"}
 {"type": "quota_open", "office": "YLO", "date": "2027-01-16", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T11:19:23+08:00", "src": "12/25/2026 11:19:08"}
 {"type": "quota_open", "office": "YLO", "date": "2027-01-30", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T11:19:23+08:00", "src": "12/25/2026 11:19:08"}
+{"type": "quota_open", "office": "FTO", "date": "2027-01-05", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "FTO", "date": "2027-01-12", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "FTO", "date": "2027-01-13", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "RKO", "date": "2026-12-30", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "RKO", "date": "2027-01-13", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "RTK", "date": "2026-12-29", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "RTK", "date": "2027-01-08", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "TMO", "date": "2027-01-13", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
+{"type": "quota_open", "office": "TMO", "date": "2027-01-15", "session": "R", "from": "r", "to": "y", "detected_at": "2026-12-25T12:34:23+08:00", "src": "12/25/2026 12:34:07"}
