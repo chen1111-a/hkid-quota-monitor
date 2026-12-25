@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T18:36:20+08:00",
+ "generated_at": "2026-12-25T18:53:27+08:00",
  "events": [
   {
    "type": "quota_gone",
-   "office": "YLO",
-   "date": "2027-01-06",
+   "office": "RTK",
+   "date": "2027-01-11",
    "session": "R",
    "from": "y",
    "to": "r",
-   "detected_at": "2026-12-25T18:36:29+08:00"
+   "detected_at": "2026-12-25T18:53:32+08:00"
   }
  ]
 }
