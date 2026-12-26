@@ -1,77 +1,50 @@
 {
- "generated_at": "2026-12-26T11:04:27+08:00",
+ "generated_at": "2026-12-26T11:18:25+08:00",
  "events": [
   {
-   "type": "quota_open",
+   "type": "quota_gone",
    "office": "FTO",
    "date": "2027-01-13",
    "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
+   "from": "y",
+   "to": "r",
+   "detected_at": "2026-12-26T11:18:26+08:00"
   },
   {
-   "type": "quota_open",
-   "office": "RHK",
-   "date": "2027-01-11",
-   "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
-  },
-  {
-   "type": "quota_open",
+   "type": "quota_gone",
    "office": "RKO",
    "date": "2026-12-28",
    "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
+   "from": "y",
+   "to": "r",
+   "detected_at": "2026-12-26T11:18:26+08:00"
   },
   {
-   "type": "quota_open",
-   "office": "RKO",
-   "date": "2026-12-29",
-   "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
-  },
-  {
-   "type": "quota_open",
-   "office": "RKO",
-   "date": "2026-12-30",
-   "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
-  },
-  {
-   "type": "quota_open",
+   "type": "quota_gone",
    "office": "RTK",
    "date": "2026-12-30",
    "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
+   "from": "y",
+   "to": "r",
+   "detected_at": "2026-12-26T11:18:26+08:00"
   },
   {
-   "type": "quota_open",
+   "type": "quota_gone",
    "office": "YLO",
    "date": "2026-12-28",
    "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
+   "from": "y",
+   "to": "r",
+   "detected_at": "2026-12-26T11:18:26+08:00"
   },
   {
-   "type": "quota_open",
+   "type": "quota_gone",
    "office": "YLO",
    "date": "2026-12-31",
    "session": "R",
-   "from": "r",
-   "to": "y",
-   "detected_at": "2026-12-26T11:04:32+08:00"
+   "from": "y",
+   "to": "r",
+   "detected_at": "2026-12-26T11:18:26+08:00"
   }
  ]
 }
