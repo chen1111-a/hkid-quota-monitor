@@ -1,8 +1,8 @@
 {
- "last_check": "2026-12-28T23:08:23+08:00",
- "source_update_time": "12/28/2026 23:07:03",
- "open_cells": 471,
- "events_this_run": 2,
- "notify_worthy": 2,
+ "last_check": "2026-12-28T23:11:23+08:00",
+ "source_update_time": "12/28/2026 23:11:04",
+ "open_cells": 470,
+ "events_this_run": 1,
+ "notify_worthy": 0,
  "stale_node_skipped": false
 }
