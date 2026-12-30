@@ -1,41 +1,14 @@
 {
- "generated_at": "2026-12-30T11:32:24+08:00",
+ "generated_at": "2026-12-30T11:48:24+08:00",
  "events": [
   {
    "type": "quota_gone",
-   "office": "FTO",
-   "date": "2027-01-14",
+   "office": "RHK",
+   "date": "2027-01-30",
    "session": "R",
    "from": "y",
    "to": "r",
-   "detected_at": "2026-12-30T11:32:34+08:00"
-  },
-  {
-   "type": "quota_gone",
-   "office": "FTO",
-   "date": "2027-01-18",
-   "session": "R",
-   "from": "y",
-   "to": "r",
-   "detected_at": "2026-12-30T11:32:34+08:00"
-  },
-  {
-   "type": "quota_gone",
-   "office": "RTK",
-   "date": "2027-01-08",
-   "session": "R",
-   "from": "y",
-   "to": "r",
-   "detected_at": "2026-12-30T11:32:34+08:00"
-  },
-  {
-   "type": "quota_gone",
-   "office": "RTK",
-   "date": "2027-01-11",
-   "session": "R",
-   "from": "y",
-   "to": "r",
-   "detected_at": "2026-12-30T11:32:34+08:00"
+   "detected_at": "2026-12-30T11:48:29+08:00"
   }
  ]
 }
