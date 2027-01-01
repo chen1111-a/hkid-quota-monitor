@@ -20,11 +20,11 @@ jobs:
     timeout-minutes: 8
     steps:
       # 浅克隆：数据提交历史每天数百条，全量 clone 会越来越慢
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
