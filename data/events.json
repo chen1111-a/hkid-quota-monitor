@@ -1,23 +1,14 @@
 {
- "generated_at": "2027-01-02T20:06:20+08:00",
+ "generated_at": "2027-01-02T20:22:39+08:00",
  "events": [
   {
    "type": "quota_gone",
    "office": "YLO",
-   "date": "2027-01-05",
+   "date": "2027-01-07",
    "session": "R",
    "from": "y",
    "to": "r",
-   "detected_at": "2027-01-02T20:06:25+08:00"
-  },
-  {
-   "type": "quota_gone",
-   "office": "YLO",
-   "date": "2027-01-11",
-   "session": "R",
-   "from": "y",
-   "to": "r",
-   "detected_at": "2027-01-02T20:06:25+08:00"
+   "detected_at": "2027-01-02T20:22:41+08:00"
   }
  ]
 }
